@@ -1,0 +1,10 @@
+{
+  "name": "weeple-logistics",
+  "version": "1.0.0",
+  "description": "201 logistics calculators (CFT, CBM, volumetric weight, freight, customs duty), India pincode search and transport quote links.",
+  "mcpServers": {
+    "weeple": {
+      "httpUrl": "https://www.weeple.in/mcp"
+    }
+  }
+}
