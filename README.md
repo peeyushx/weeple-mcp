@@ -4,7 +4,7 @@
 
 <img src="icon.png" alt="Weeple" width="80" align="right">
 
-**234 free logistics calculators (CFT, CBM, volumetric weight, freight, customs duty), India pincode search and transport quote links for AI assistants.**
+**251 free logistics calculators (CFT, CBM, volumetric weight, freight, customs duty), India pincode search and transport quote links for AI assistants.**
 
 Weeple Logistics Tools lets AI assistants answer freight and shipping questions with real formulas: CFT/CBM and volumetric weight, chargeable weight, truck size, part-load and truck freight, container loading, air and courier charges, EOQ and safety stock, packing, Indian customs duty, GST, e-way bill validity, unit converters and CO2. It also searches India's pincode directory (post offices, district, nearby pincodes) and returns prefilled Weeple quote links. It never books or submits anything.
 
@@ -18,7 +18,7 @@ Weeple Logistics Tools lets AI assistants answer freight and shipping questions 
 
 | Tool | What it does |
 |---|---|
-| `search_calculators` | Find the right calculator among 234 logistics tools by keyword or category. |
+| `search_calculators` | Find the right calculator among 251 logistics tools by keyword or category. |
 | `get_calculator` | Inputs (units, options, defaults), formula and JSON schema of a calculator. |
 | `run_calculator` | Run any calculator and get results with units, notes and breakdown tables. |
 | `find_pincode` | Search India's pincode directory: post offices, district, state, nearby pincodes. |
