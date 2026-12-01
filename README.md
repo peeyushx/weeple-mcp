@@ -10,6 +10,7 @@ Weeple Logistics Tools lets AI assistants answer freight and shipping questions 
 
 - **Server URL:** `https://www.weeple.in/mcp`
 - **Transport:** Streamable HTTP (stateless)
+- **Capabilities:** 5 tools, 6 prompts, 5 resources
 - **Authentication:** none – free, no API key
 - **Docs:** https://www.weeple.in/tools/mcp-server
 - **Publisher:** [Weeple Logistics Solution Private Limited](https://www.weeple.in) · support: growth@weeple.in
@@ -24,7 +25,32 @@ Weeple Logistics Tools lets AI assistants answer freight and shipping questions 
 | `find_pincode` | Search India's pincode directory: post offices, district, state, nearby pincodes. |
 | `get_transport_quote` | Prefilled Weeple quote link, live-rates link, phone and WhatsApp. Never submits anything. |
 
-All tools are read-only.
+All tools are read-only. A second endpoint, `https://www.weeple.in/mcp/full`, exposes every calculator as its own tool for clients that prefer that.
+
+## Prompts
+
+Ready-made starting points that MCP clients show in their prompt or slash-command menu.
+
+| Prompt | What it does |
+|---|---|
+| `plan_shipment` | Volume (CFT/CBM), chargeable weight and truck size for a consignment. |
+| `part_load_or_full_truck` | Compare part-load and full-truck freight and find the break-even weight. |
+| `import_landed_cost` | Indian customs duty (BCD, SWS, IGST) and landed cost of an import. |
+| `house_shifting_plan` | Household goods volume, truck size and a Weeple quote link for a home move. |
+| `check_freight_bill` | Rebuild a part-load LR (docket) bill from its rate card to check the amount. |
+| `pincode_and_serviceability` | Pincode of a locality, or post offices and nearby pincodes of a pincode. |
+
+## Resources
+
+Read-only reference data a client can attach to a chat as context.
+
+| Resource | What it contains |
+|---|---|
+| `weeple://calculators` | Index of all 251 calculators by category, with slugs. |
+| `weeple://categories` | The calculator categories, with counts and links (JSON). |
+| `weeple://about` | What Weeple Logistics does, how quotes work and contact details. |
+| `weeple://calculators/{slug}` | Formula, inputs, units and defaults of one calculator. |
+| `weeple://pincodes/{pincode}` | Post offices, district, state and nearby pincodes for a pincode (JSON). |
 
 ## Connect
 
@@ -73,3 +99,9 @@ gemini extensions install https://github.com/peeyushx/weeple-mcp
 No account or personal data is collected through the MCP server. Calculators run per request and store nothing. See the [privacy policy](https://www.weeple.in/privacy-policy).
 
 Results are estimates for planning; confirm final rates, taxes and rules with your carrier or the relevant authority.
+
+## License
+
+The configuration files and documentation in this repository are released under the [MIT License](LICENSE). The hosted service is provided free of charge by Weeple Logistics Solution Private Limited; see the [terms](https://www.weeple.in/t&c).
+
+To report a security issue, see [SECURITY.md](SECURITY.md).
