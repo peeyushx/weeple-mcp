@@ -1,5 +1,7 @@
 # Weeple Logistics Tools – MCP server
 
+[![Weeple Logistics Tools MCP connector](https://glama.ai/mcp/connectors/in.weeple/logistics/badges/score.svg)](https://glama.ai/mcp/connectors/in.weeple/logistics)
+
 <img src="icon.png" alt="Weeple" width="80" align="right">
 
 **217 free logistics calculators (CFT, CBM, volumetric weight, freight, customs duty), India pincode search and transport quote links for AI assistants.**
