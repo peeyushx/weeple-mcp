@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "in.weeple/logistics",
   "title": "Weeple Logistics Tools",
-  "description": "234 logistics calculators (CFT, CBM, freight, customs), India pincode search, transport quotes.",
-  "version": "1.3.0",
+  "description": "251 logistics calculators (CFT, CBM, freight, customs), India pincode search, transport quotes.",
+  "version": "1.4.0",
   "websiteUrl": "https://www.weeple.in/tools/mcp-server",
   "repository": {
     "url": "https://github.com/peeyushx/weeple-mcp",
