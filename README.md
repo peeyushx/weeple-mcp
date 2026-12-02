@@ -94,6 +94,12 @@ gemini extensions install https://github.com/peeyushx/weeple-mcp
 - "What is the pincode of Wagholi, Pune?"
 - "Get me a Weeple quote to move a 2BHK from Indore to Pune."
 
+## Try it on Glama
+
+[![Weeple Logistics Tools MCP connector](https://glama.ai/mcp/connectors/in.weeple/logistics/badges/score.svg)](https://glama.ai/mcp/connectors/in.weeple/logistics)
+
+The server is listed on [Glama](https://glama.ai/mcp/connectors/in.weeple/logistics), where you can browse its tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before adding it to your client.
+
 ## REST API
 
 Not using an AI assistant? The same calculators are available as a free REST API at `https://www.weeple.in/api/v1` (no key; 60 requests a minute per IP). Docs: [weeple.in/tools/api](https://www.weeple.in/tools/api) · OpenAPI, Postman collection and examples: [peeyushx/weeple-logistics-api](https://github.com/peeyushx/weeple-logistics-api).
