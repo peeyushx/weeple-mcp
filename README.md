@@ -94,6 +94,10 @@ gemini extensions install https://github.com/peeyushx/weeple-mcp
 - "What is the pincode of Wagholi, Pune?"
 - "Get me a Weeple quote to move a 2BHK from Indore to Pune."
 
+## REST API
+
+Not using an AI assistant? The same calculators are available as a free REST API at `https://www.weeple.in/api/v1` (no key; 60 requests a minute per IP). Docs: [weeple.in/tools/api](https://www.weeple.in/tools/api) · OpenAPI, Postman collection and examples: [peeyushx/weeple-logistics-api](https://github.com/peeyushx/weeple-logistics-api).
+
 ## Privacy
 
 No account or personal data is collected through the MCP server. Calculators run per request and store nothing. See the [privacy policy](https://www.weeple.in/privacy-policy).
